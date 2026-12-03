@@ -1,5 +1,13 @@
-Подсчёт количества звёзд
+# Stars Counter
 
-Решение 1 - сегментация звёзд на фото; 
+Two approaches to counting stars in images: star segmentation and direct counting.
 
-Решение 2 - подсчёт количества звёзд
+**Stack:** Python, OpenCV
+
+## Notes
+
+- Image-processing educational task.
+
+## Кратко по-русски
+
+Подсчёт звёзд на изображениях: сегментация и прямой подсчёт.
